@@ -211,7 +211,7 @@ FDE_Agentic_RAG_IT_Copilot/
 │   │
 │   ├── rag/
 │   │   ├── state.py               # LangGraph state + structured decisions
-│   │   ├── vectorstore.py         # Pinecone + embeddings
+│   │   ├── vectorstore.py         # Supabase + embeddings
 │   │   └── workflow.py            # Complete Agentic RAG graph
 │   │
 │   ├── services/
@@ -488,7 +488,7 @@ Recursive Chunking
   ↓
 Embeddings
   ↓
-Pinecone Indexing
+Supabase Indexing
   ↓
 Immediately Available for Retrieval
 ```
